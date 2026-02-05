@@ -1,0 +1,10 @@
+# Render deployment configuration
+services:
+  - type: web
+    name: incuxai-certificate-api
+    env: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 8000
